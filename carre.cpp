@@ -20,3 +20,18 @@ void CCarre::Afficher() {
     cout << "Carre -> sx : " << sx << ", sy : " << sy << ", cote : " << cote << endl;
 }
 
+int CCarre::Getsx()
+{
+    return sx;
+}
+
+int CCarre::Getsy()
+{
+    return sy;
+}
+
+int CCarre::GetCote()
+{
+    return cote;
+}
+

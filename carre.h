@@ -31,4 +31,26 @@ public:
     // Sortie : Aucune
 
     void Afficher();
+
+
+ ////// Question 3 : Accesseurs (Getters)
+
+// Fonction : Retourne la coordonnée X du sommet supérieur gauche
+// Entrée : Aucune
+// Sortie : int - valeur de sx
+
+    int Getsx();
+
+    // Fonction : Retourne la coordonnée Y du sommet supérieur gauche
+    // Entrée : Aucune
+    // Sortie : int - valeur de sy
+
+    int Getsy();
+
+    // Fonction : Retourne la longueur du côté du carré
+    // Entrée : Aucune
+    // Sortie : int - valeur de cote
+
+    int GetCote();
+
 };

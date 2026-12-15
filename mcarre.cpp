@@ -5,7 +5,7 @@
 using namespace std;
 
 int main() {
-    CCarre c1; // Création d'un objet carré
+    CCarre c1{}; // Création d'un objet carré
 
     // Initialisation des attributs via les setters
     c1.Setsx(10);
@@ -14,6 +14,12 @@ int main() {
 
     // Affichage des caractéristiques
     c1.Afficher();
+
+
+    // Question 3 : Test des méthodes Get
+    cout << "Test des Getters -> sx : " << c1.Getsx()
+        << ", sy : " << c1.Getsy()
+        << ", cote : " << c1.GetCote() << endl;
 
     return 0;
 }
