@@ -21,5 +21,15 @@ int main() {
         << ", sy : " << c1.Getsy()
         << ", cote : " << c1.GetCote() << endl;
 
+
+    // Question 4 : Test de la méthode Deplacer
+    c1.Deplacer('s', 15);
+    c1.Deplacer('e', 5);
+    cout << "Apres deplacement -> ";
+    c1.Afficher();
+
     return 0;
 }
+
+
+
